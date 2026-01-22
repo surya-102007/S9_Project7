@@ -29,17 +29,17 @@ function Contact() {
 
                     <div className="info-section">
                          <p>I'm belongs to ---{location.state?.course}</p>
-                        <p><span>ID Number:</span> 2500030162</p>
-                        <p><span>Name:</span> Dheeraj Mani Kumar</p>
-                        <p><span>Phone:</span> 9347457540</p>
-                        <p><span>Email:</span> dheeraj@gmail.com</p>
+                        <p><span>ID Number:</span> 2500031008</p>
+                        <p><span>Name:</span> A.Surya Prakash</p>
+                        <p><span>Phone:</span> 9247101135</p>
+                        <p><span>Email:</span> suryaprakasha788@gmail.com</p>
                         <p><span>Address:</span> Vijayawada , Andhra Pradesh</p>
-                        <p><span>Department:</span> CSE</p>
+                        <p><span>Department:</span> CS</p>
                         <p><span>College:</span>KL UNIVERSITY</p>
                     </div>
                     {/* Message Box */}
         <div className="contact-card message-card">
-          <h2>Send a Message</h2>
+          <h2>Send a Message</h2>  
           <input type="text" placeholder="Your Name" />
           <input type="email" placeholder="Your Email" />
           <textarea placeholder="Your Message"></textarea>
